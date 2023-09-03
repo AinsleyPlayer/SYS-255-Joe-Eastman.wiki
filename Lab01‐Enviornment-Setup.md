@@ -56,16 +56,19 @@ The preferred DNS server should also be 10.0.5.2
 —----------------------
 
 Next we setup the PfSense(login using defaults)
+
 <img width="466" alt="image" src="https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/4a3552b7-675e-468d-a10c-de36b6d9f844">
 <img width="468" alt="image" src="https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/d4e89bc7-64b5-4bd9-9011-b2c0432620b8">
 
 
 Ping champlain to make sure things work
+
 <img width="472" alt="image" src="https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/d80a4e36-2b5b-4718-a70b-bd97fb75734a">
 
 
 
 Check to make sure all your information is as follows
+
 <img width="386" alt="image" src="https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/d86a22d7-031b-4f7a-8c1d-b21ea1a82ff2">
 “whoami”(which gets a response telling the computer’s username and domain name information), “hostname”(which gives you the computer’s host name), “ping -n 1 google.com”(which sends one packet to google.com and returns one back), and “ipconfig /all”(which tells you all the configurations of the computer).
 
