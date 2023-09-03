@@ -31,6 +31,7 @@ PfSense automatically is assuming that the first interface will go to our LAN, w
 —--------------------------
 
 Next we are going to add a new local admin user 
+
 <img width="469" alt="image" src="https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/1016727c-444c-4425-96c8-1a0bab0e14cc">
 
 To get here, click on the little window and type in ‘lusmgr’(if you don’t type in the whole thing it won’t pop up.
