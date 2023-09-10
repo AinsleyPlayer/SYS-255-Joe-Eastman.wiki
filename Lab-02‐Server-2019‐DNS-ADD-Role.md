@@ -104,8 +104,11 @@ Expand the tabs until you get to the yourname.local tab, there should already be
 
 From the DNS Manager select New Host(A or AAAA)...
 
+
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/985869b0-de0f-4724-89c3-580d894d9b90)
+
 Add the following
+
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/368b058b-cb00-4042-8b59-d2e9462edcb6)
 
 Just kidding, Joe's labs could never be this easy.
@@ -132,9 +135,13 @@ Legitimately just unclick the box, press apply, then reclick the box, and hit ap
 On AD01, click on the Active Directory Users and Computers
 
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/aa25d7ca-b6b5-455f-89cc-96a5c324420f)
+
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/eda172d8-328d-4732-84c1-c60a4f5f2f8e)
+
 And add a new user.
+
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/0d48101c-6ac0-42fd-9371-d21a20f4ddb1)
+
 To make sure we remember it is a Domain Administrator account, add a little -adm.
 
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/42e8ee39-7269-4345-abd8-b25363f279d2)
@@ -143,7 +150,9 @@ Uncheck the box saying that the user must change password at next login.
 
 
 Now we are going to give the user some power, click on name and then click “add to a group”, and enter the group name “Domain Admins”
+
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/df388366-198b-4404-a3a8-978d3f5a0395)
+
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/5b3d7c5d-a5f3-4062-a058-2dc21cf55945)
 
 -----
@@ -151,8 +160,11 @@ Now we are going to give the user some power, click on name and then click “ad
 **Preparing wks01 to join yourname.local**
 
 On wks01 change your DNS to 10.0.5.5 because it’s our new server
+
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/f9a1ab35-9b04-4338-b40e-a9081e448d5d)
+
 With this all put into place, the following commands should work as such.
+
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/06757c93-5222-478d-9b07-735bf04c8aa1)
 
 -----
@@ -160,8 +172,11 @@ With this all put into place, the following commands should work as such.
 **Joining wks01 to the new domain**
 
 On wks01 go into Control Panel -> Systems and Security -> System, and click to change, we are going to click from workgroup to Domain, and input the domain name.
+
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/87bd9548-450a-448a-908d-aac7817ae594)
+
 In this instance my domain name is actually ainsley.local -  after joining, your computer will once again restart and you’re pretty much all set!
+
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/1c802b0e-7a92-4928-b679-a683317f20d3)
 
 
