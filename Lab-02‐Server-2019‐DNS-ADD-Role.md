@@ -74,6 +74,7 @@ Because we are using a .local account and not a top level domain, we will get an
 **DNS**
 
 With the installation, our DNS has now changed as well to 127.0.0.1 aka the loopback adapter for ad01 (it points to itself)
+
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/caf1cde1-c7d9-4be4-9647-89dda0fd995e)
 
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/9f200c3c-bb5f-43da-bf92-620b16bbb36f)
