@@ -34,7 +34,7 @@ Next we are going to add a new local admin user
 
 <img width="469" alt="image" src="https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/1016727c-444c-4425-96c8-1a0bab0e14cc">
 
-To get here, click on the little window and type in ‘lusmgr’(if you don’t type in the whole thing it won’t pop up.
+To get here, click on the little window and type in ‘lusrmgr.msc’(if you don’t type in the whole thing it won’t pop up.
 
 Add a new user and change their group type so they have admin access. Change the group to be an admin by entering this in = WKS01-AINSLEY\Administrators
 
