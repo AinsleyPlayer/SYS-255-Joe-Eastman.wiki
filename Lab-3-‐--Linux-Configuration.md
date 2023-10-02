@@ -26,7 +26,7 @@ Now we will configure things. Click the tab button until you get to “IPv4 Conf
 
 Make sure that “Automatically Connect” has an X in the box
 
-Keep hitting Tab until you get to <OK>
+Keep hitting Tab until you get to "<OK>"
 
 —-------------------
 
