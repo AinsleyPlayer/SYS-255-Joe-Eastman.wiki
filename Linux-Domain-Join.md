@@ -29,12 +29,14 @@ We will use the command ‘realm join --user=your-domain-admin-username@yourdoma
 
 
 —-------------------------
+
 For our next deliverable, log into an AD domain named user and use the commands ‘id’, ‘whoami’, and  ‘pwd’
 
 
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/48f95321-ccd2-476a-8c26-339c1ee4cbad)
 
 —-------------------------
+
 The realm join operation should add web01 to Active Directory Users and Computers on the Domain Controller.
 
 
