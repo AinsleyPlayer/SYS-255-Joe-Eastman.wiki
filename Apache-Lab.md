@@ -19,7 +19,6 @@ First things first, we are going to set up our new box (for other people it woul
 
 
 Make sure network adapter is set to LAN
-
 --------------
 
 **SSH Security**
@@ -46,6 +45,7 @@ Because my IP address wasn’t loading before we are using the commands 'ifdown 
 
 
 —-------------------------
+
 Using the command ‘sudo nano /etc/ssh/sshd_config’ we are going to change things so you cannot permit root login, so under the line ‘#PermitRootLogin’ change it from ‘yes’ to ‘no’ then do Ctrl + O to write this, then Ctrl + X to quit
 
 
@@ -56,7 +56,6 @@ We will now restart the service with the commands ‘systemctl restart sshd’ t
 
 
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/e4d99271-028a-4b36-963e-8f18f2f872fa)
-
 
 —---------------
 
@@ -74,7 +73,6 @@ Now, we need to connect blog01 to ad02’s DNS service through Forward Lookup Zo
 
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/04da3408-c520-4ce5-9a99-b93639d3b793)
 
-
 —-------------------
 
 After adding blog01 to our DNS, we will ssh into blog01, but first we need to add our user to root
@@ -87,6 +85,7 @@ After adding blog01 to our DNS, we will ssh into blog01, but first we need to ad
 
 
 —------------------------------
+
 **HTTP/Running Apache**
 
 We will now go back into blog01 and by using ‘yum’ we will install the httpd package
@@ -100,9 +99,8 @@ When prompted, type ‘yes’ to complete the installation
 
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/73df4794-795c-4cf4-80d4-b60ae004ed76)
 
-
-
 —----------------------------
+
 We want to use the following commands to add ports 80/tcp &443/tpc
 
 
@@ -162,8 +160,8 @@ And setting this up you can save it with ‘:wq’, leading to your site to look
 
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/e4fcf46f-efc1-4fd0-8aa8-4cd80a65dc65)
 
-
 —-----------------
+
 We will now be installing php via yum
 
 
@@ -173,7 +171,6 @@ We will now be installing php via yum
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/6355ee42-6d11-4a9d-bf08-6737bd80d9d2)
 
 Success! 
-
 —---------------
 
 **PHP**
@@ -199,8 +196,8 @@ And make sure everything is running
 
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/854daccb-360f-44ca-b150-2d707ac77467)
 
-
 —--------------------------------------
+
 **Troubleshoot issue I had**
 
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/e89159f8-86b9-409d-b397-414dfc531b3f)
