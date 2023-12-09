@@ -66,6 +66,7 @@ I’m also going to add a new user with the command ‘useradd ainsley’ and gi
 
 
 We will then use the command ‘reboot’
+
 —--------------
 
 Now, we need to connect blog01 to ad02’s DNS service through Forward Lookup Zones, and make sure it shows up in Reverse Lookup Zones
