@@ -171,6 +171,7 @@ We will now be installing php via yum
 ![image](https://github.com/AinsleyPlayer/SYS-255-Joe-Eastman/assets/90421152/6355ee42-6d11-4a9d-bf08-6737bd80d9d2)
 
 Success! 
+
 —---------------
 
 **PHP**
